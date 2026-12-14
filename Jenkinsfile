@@ -10,7 +10,7 @@ pipeline {
 
         stage('Run Script') {
             steps {
-                bat 'python test.py'
+                bat '"C:\Users\ashis\AppData\Local\Programs\Python\Python312\python.exe" test.py'
             }
         }
     }
